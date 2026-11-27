@@ -60,6 +60,7 @@
       input:focus, select:focus, button:focus-visible { outline: 3px solid #93c5fd; outline-offset: 2px; }
       textarea:focus { outline: 3px solid #93c5fd; outline-offset: 2px; }
       .teams { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; }
+      .team-settings { display: grid; gap: .8rem; }
       .hint { margin: -.5rem 0 0; color: #64748b; font-size: .9rem; line-height: 1.5; }
       .setup-message { min-height: 1.5rem; margin: -.75rem 0 0; color: #b91c1c; font-size: .9rem; }
       .custom-dictionary { display: grid; gap: .75rem; }
@@ -117,17 +118,31 @@
         </label>
         <div class="custom-dictionary" id="custom-dictionary" hidden>
           <label for="custom-json">Paste your dictionary JSON</label>
-          <textarea id="custom-json" spellcheck="false" placeholder='{"daily objects":["alarm clock"],"travel":["airport"],"entertainment":["movie star"],"sports and outdoors":["hiking"]}'></textarea>
-          <p class="hint">Your dictionary must include all four categories shown in the prompt below. It is used for this game session and is not uploaded or saved.</p>
+          <textarea id="custom-json" spellcheck="false" placeholder='{"A1":{"daily objects":[{"phrase":"reloj","translation":"clock"}]}}'></textarea>
+          <p class="hint">Use the level/category format in the prompt for team-specific words and English hints. Older category-only dictionaries are supported too; those words are used at every level. This dictionary stays in your game session.</p>
           <details class="prompt">
             <summary>Show the prompt to generate a dictionary with an LLM</summary>
             <label for="llm-prompt">Copy and paste this prompt into your LLM</label>
-            <textarea id="llm-prompt" readonly rows="9">Create a Catchphrase word dictionary as valid JSON only. Do not include markdown fences or any text outside the JSON. Use exactly these four category keys: "daily objects", "travel", "entertainment", and "sports and outdoors". Each key must have an array of 25 short, family-friendly words or phrases suitable for a party guessing game. Use distinct entries; do not include category names as entries. Follow this exact structure:
+            <textarea id="llm-prompt" readonly rows="14">Create a Catchphrase word dictionary as valid JSON only. Do not include markdown fences or any text outside the JSON. Use exactly these level keys: "A1", "B1", and "C1". Under each level use exactly these category keys: "daily objects", "travel", "entertainment", and "sports and outdoors". Each category must have an array of 25 short, family-friendly Spanish phrases suitable for a party guessing game at that CEFR level. Each entry must include its English translation. Use distinct entries; do not include category names as entries. Follow this exact structure:
 {
-  "daily objects": ["word or phrase"],
-  "travel": ["word or phrase"],
-  "entertainment": ["word or phrase"],
-  "sports and outdoors": ["word or phrase"]
+  "A1": {
+    "daily objects": [{"phrase":"reloj","translation":"clock"}],
+    "travel": [{"phrase":"avión","translation":"plane"}],
+    "entertainment": [{"phrase":"canción","translation":"song"}],
+    "sports and outdoors": [{"phrase":"fútbol","translation":"football"}]
+  },
+  "B1": {
+    "daily objects": [{"phrase":"aspiradora","translation":"vacuum cleaner"}],
+    "travel": [{"phrase":"reserva","translation":"reservation"}],
+    "entertainment": [{"phrase":"personaje","translation":"character"}],
+    "sports and outdoors": [{"phrase":"competición","translation":"competition"}]
+  },
+  "C1": {
+    "daily objects": [{"phrase":"mando a distancia","translation":"remote control"}],
+    "travel": [{"phrase":"hacer turismo","translation":"go sightseeing"}],
+    "entertainment": [{"phrase":"galería de arte","translation":"art gallery"}],
+    "sports and outdoors": [{"phrase":"bicicleta de montaña","translation":"mountain bike"}]
+  }
 }</textarea>
             <button class="secondary" id="copy-prompt" type="button">Copy prompt</button>
             <p class="copy-status" id="copy-status" role="status"></p>
@@ -152,8 +167,26 @@
           </select>
         </label>
         <div class="teams">
-          <label>Team 1 name<input id="team-one" maxlength="20" value="Team 1"></label>
-          <label>Team 2 name<input id="team-two" maxlength="20" value="Team 2"></label>
+          <div class="team-settings">
+            <label>Team 1 name<input id="team-one" maxlength="20" value="Team 1"></label>
+            <label>Team 1 level
+              <select id="team-one-level">
+                <option value="A1">A1 — Beginner</option>
+                <option value="B1" selected>B1 — Intermediate</option>
+                <option value="C1">C1 — Advanced</option>
+              </select>
+            </label>
+          </div>
+          <div class="team-settings">
+            <label>Team 2 name<input id="team-two" maxlength="20" value="Team 2"></label>
+            <label>Team 2 level
+              <select id="team-two-level">
+                <option value="A1">A1 — Beginner</option>
+                <option value="B1" selected>B1 — Intermediate</option>
+                <option value="C1">C1 — Advanced</option>
+              </select>
+            </label>
+          </div>
         </div>
         <p class="hint">Take turns describing the word without saying it. Pass the device after each correct guess. The team holding it when time runs out loses the round.</p>
         <p class="setup-message" id="setup-message" role="status"></p>
@@ -170,9 +203,11 @@
         <p class="word" id="word">Ready?</p>
         <div class="actions">
           <button class="secondary" id="pass">Pass</button>
+          <button class="secondary" id="hint" aria-pressed="false">Show English hint</button>
           <button class="secondary" id="correct">Got it!</button>
           <button class="correct" id="start-round">Start timer</button>
         </div>
+        <p class="message" id="hint-display" hidden></p>
         <p class="message" id="message" role="status"></p>
       </section>
 
@@ -197,24 +232,38 @@
       const customDictionary = document.querySelector("#custom-dictionary");
       const customJson = document.querySelector("#custom-json");
       const categories = ["daily objects", "travel", "entertainment", "sports and outdoors"];
+      const levels = ["A1", "B1", "C1"];
       let teams = ["Team 1", "Team 2"];
+      let teamLevels = ["B1", "B1"];
       let scores = [0, 0];
       let roundNumber = 1;
       let activeTeam = 0;
       let secondsLeft = 45;
       let duration = 45;
       let intervalId;
+      let countdownTimeoutId;
+      let countdownStarted = false;
+      let audioContext;
       let wordCategories;
-      let words = [];
-      let usedWords = [];
+      let wordPools = {};
+      let usedWords = {};
+      let currentWord;
 
       function showWord() {
-        if (usedWords.length === words.length) usedWords = [];
-        const available = words.filter((_, index) => !usedWords.includes(index));
+        const level = teamLevels[activeTeam];
+        const words = wordPools[level];
+        if (usedWords[level].length === words.length) usedWords[level] = [];
+        const available = words.filter((_, index) => !usedWords[level].includes(index));
         const index = Math.floor(Math.random() * available.length);
-        const chosenWord = available[index];
-        usedWords.push(words.indexOf(chosenWord));
-        wordDisplay.textContent = chosenWord;
+        currentWord = available[index];
+        usedWords[level].push(words.indexOf(currentWord));
+        wordDisplay.textContent = currentWord.phrase;
+        const hintButton = document.querySelector("#hint");
+        hintButton.textContent = "Show English hint";
+        hintButton.setAttribute("aria-pressed", "false");
+        const hintDisplay = document.querySelector("#hint-display");
+        hintDisplay.textContent = "";
+        hintDisplay.hidden = true;
       }
 
       function updateTimer() {
@@ -222,19 +271,82 @@
         timerDisplay.classList.toggle("urgent", secondsLeft <= 10);
       }
 
+      function getAudioContext() {
+        const AudioContextConstructor = window.AudioContext || window.webkitAudioContext;
+        if (!AudioContextConstructor) {
+          message.textContent = "Audio cues aren't supported by this browser.";
+          return undefined;
+        }
+        try {
+          audioContext = audioContext || new AudioContextConstructor();
+        } catch (error) {
+          console.error("Could not create Catchphrase audio:", error);
+          message.textContent = "Audio couldn't start. Check your browser's sound settings.";
+          return undefined;
+        }
+        if (audioContext.state === "suspended") {
+          audioContext.resume().catch(error => {
+            console.error("Could not start Catchphrase audio:", error);
+            message.textContent = "Audio couldn't start. Check your browser's sound settings.";
+          });
+        }
+        return audioContext;
+      }
+
+      function playTone(frequency, durationSeconds, volume, startTime) {
+        if (!audioContext || audioContext.state !== "running") return;
+        const oscillator = audioContext.createOscillator();
+        const gain = audioContext.createGain();
+        const startsAt = startTime || audioContext.currentTime;
+        oscillator.type = "square";
+        oscillator.frequency.setValueAtTime(frequency, startsAt);
+        gain.gain.setValueAtTime(volume, startsAt);
+        gain.gain.exponentialRampToValueAtTime(0.001, startsAt + durationSeconds);
+        oscillator.connect(gain);
+        gain.connect(audioContext.destination);
+        oscillator.start(startsAt);
+        oscillator.stop(startsAt + durationSeconds);
+      }
+
+      function playCountdownTick() {
+        if (secondsLeft <= 0 || !intervalId) return;
+        playTone(740, 0.09, 0.22);
+        const delay = Math.max(140, Math.round(1000 * secondsLeft / 30));
+        countdownTimeoutId = window.setTimeout(playCountdownTick, delay);
+      }
+
+      function playEndAlarm() {
+        const context = getAudioContext();
+        if (!context || context.state !== "running") return;
+        const start = context.currentTime;
+        for (let index = 0; index < 6; index += 1) {
+          playTone(index % 2 === 0 ? 880 : 660, 0.28, 0.65, start + index * 0.38);
+        }
+      }
+
       function startTimer() {
         if (intervalId) return;
         message.textContent = "";
+        getAudioContext();
         intervalId = window.setInterval(() => {
           secondsLeft -= 1;
           updateTimer();
-          if (secondsLeft <= 0) endRound();
+          if (secondsLeft <= 0) {
+            endRound();
+          } else if (secondsLeft <= 30 && !countdownStarted) {
+            countdownStarted = true;
+            playCountdownTick();
+          }
         }, 1000);
       }
 
       function endRound() {
         window.clearInterval(intervalId);
         intervalId = undefined;
+        window.clearTimeout(countdownTimeoutId);
+        countdownTimeoutId = undefined;
+        countdownStarted = false;
+        playEndAlarm();
         game.hidden = true;
         result.hidden = false;
         const losingTeam = activeTeam;
@@ -258,6 +370,7 @@
       function beginRound() {
         activeTeam = roundNumber % 2 === 1 ? 0 : 1;
         secondsLeft = duration;
+        countdownStarted = false;
         updateTimer();
         document.querySelector("#round").textContent = `Round ${roundNumber}`;
         document.querySelector("#turn").textContent = `${teams[activeTeam]}'s turn`;
@@ -277,20 +390,51 @@
         }
 
         if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) {
-          throw new Error("The dictionary must be a JSON object with the four category keys.");
+          throw new Error("The dictionary must be a JSON object.");
         }
-        if (Object.keys(parsed).some(category => !categories.includes(category))) {
-          throw new Error("Use only these category keys: daily objects, travel, entertainment, sports and outdoors.");
-        }
-        for (const category of categories) {
-          if (!Array.isArray(parsed[category]) || parsed[category].length === 0) {
-            throw new Error(`The "${category}" category must be a non-empty array.`);
+
+        function parseCategories(dictionary, levelName) {
+          if (!dictionary || typeof dictionary !== "object" || Array.isArray(dictionary)) {
+            throw new Error(`The ${levelName} dictionary must be an object with the four category keys.`);
           }
-          if (parsed[category].some(word => typeof word !== "string" || !word.trim())) {
-            throw new Error(`Every entry in "${category}" must be a non-empty string.`);
+          if (Object.keys(dictionary).some(category => !categories.includes(category))) {
+            throw new Error("Use only these category keys: daily objects, travel, entertainment, sports and outdoors.");
           }
+          const result = {};
+          for (const category of categories) {
+            const entries = dictionary[category];
+            if (!Array.isArray(entries) || entries.length === 0) {
+              throw new Error(`The "${category}" category in ${levelName} must be a non-empty array.`);
+            }
+            result[category] = entries.map(entry => {
+              if (typeof entry === "string" && entry.trim()) {
+                return { phrase: entry.trim(), translation: "" };
+              }
+              if (entry && typeof entry === "object" && !Array.isArray(entry) &&
+                typeof entry.phrase === "string" && entry.phrase.trim() &&
+                typeof entry.translation === "string") {
+                return { phrase: entry.phrase.trim(), translation: entry.translation.trim() };
+              }
+              throw new Error(`Every entry in "${category}" in ${levelName} must be a phrase or a phrase/translation object.`);
+            });
+          }
+          return result;
         }
-        return parsed;
+
+        if (Object.keys(parsed).some(level => levels.includes(level))) {
+          if (Object.keys(parsed).some(level => !levels.includes(level))) {
+            throw new Error("Use only these level keys: A1, B1, and C1.");
+          }
+          const result = {};
+          for (const level of levels) {
+            if (!parsed[level]) throw new Error(`The dictionary must include a "${level}" level.`);
+            result[level] = parseCategories(parsed[level], level);
+          }
+          return result;
+        }
+
+        const legacyCategories = parseCategories(parsed, "custom");
+        return Object.fromEntries(levels.map(level => [level, legacyCategories]));
       }
 
       dictionarySource.addEventListener("change", () => {
@@ -327,18 +471,26 @@
           }
 
           const category = document.querySelector("#category").value;
-          words = category === "toss-up"
-            ? Object.values(wordCategories).flat()
-            : wordCategories[category];
-
-          if (!Array.isArray(words) || words.length === 0) {
-            throw new Error(`No words found for category: ${category}`);
+          wordPools = {};
+          for (const level of levels) {
+            const levelCategories = wordCategories[level];
+            const words = category === "toss-up"
+              ? Object.values(levelCategories || {}).flat()
+              : levelCategories && levelCategories[category];
+            if (!Array.isArray(words) || words.length === 0) {
+              throw new Error(`No words found for ${level} in category: ${category}`);
+            }
+            wordPools[level] = words;
           }
 
-          usedWords = [];
+          usedWords = Object.fromEntries(levels.map(level => [level, []]));
           teams = [
             document.querySelector("#team-one").value.trim() || "Team 1",
             document.querySelector("#team-two").value.trim() || "Team 2"
+          ];
+          teamLevels = [
+            document.querySelector("#team-one-level").value,
+            document.querySelector("#team-two-level").value
           ];
           duration = Number(document.querySelector("#duration").value);
           beginRound();
@@ -353,6 +505,17 @@
       });
 
       document.querySelector("#start-round").addEventListener("click", startTimer);
+      document.querySelector("#hint").addEventListener("click", event => {
+        const button = event.currentTarget;
+        const hintDisplay = document.querySelector("#hint-display");
+        const showingHint = button.getAttribute("aria-pressed") === "true";
+        button.setAttribute("aria-pressed", String(!showingHint));
+        button.textContent = showingHint ? "Show English hint" : "Hide English hint";
+        hintDisplay.textContent = showingHint
+          ? ""
+          : currentWord.translation || "No English hint is available for this custom phrase.";
+        hintDisplay.hidden = showingHint;
+      });
       document.querySelector("#pass").addEventListener("click", () => {
         showWord();
         message.textContent = "New word. Keep going!";

@@ -1,407 +1,1620 @@
 {
-  "daily objects": [
-    "cepillo de dientes",
-    "teléfono móvil",
-    "llaves",
-    "mochila",
-    "reloj",
-    "gafas de sol",
-    "botella de agua",
-    "paraguas",
-    "almohada",
-    "manta",
-    "espejo",
-    "cuchara",
-    "tenedor",
-    "taza",
-    "plato",
-    "nevera",
-    "microondas",
-    "aspiradora",
-    "lavadora",
-    "toalla",
-    "zapatos",
-    "camiseta",
-    "sombrero",
-    "lápiz",
-    "ordenador",
-    "bolígrafo",
-    "cuaderno",
-    "libro",
-    "gafas",
-    "cartera",
-    "monedero",
-    "reloj de pulsera",
-    "cinturón",
-    "chaqueta",
-    "pantalones",
-    "calcetines",
-    "abrigo",
-    "bufanda",
-    "guantes",
-    "cepillo",
-    "peine",
-    "jabón",
-    "champú",
-    "esponja",
-    "secador de pelo",
-    "papel higiénico",
-    "pañuelo",
-    "crema",
-    "perfume",
-    "cama",
-    "sofá",
-    "silla",
-    "mesa",
-    "escritorio",
-    "lámpara",
-    "televisión",
-    "mando a distancia",
-    "altavoz",
-    "auriculares",
-    "cargador",
-    "enchufe",
-    "cable",
-    "cámara",
-    "batería",
-    "linterna",
-    "reloj despertador",
-    "vela",
-    "cerilla",
-    "tijeras",
-    "pegamento",
-    "regla",
-    "mochila escolar",
-    "estuche",
-    "papel",
-    "sobre",
-    "caja",
-    "bolsa",
-    "botella",
-    "vaso",
-    "sartén",
-    "olla",
-    "cuchillo",
-    "tabla de cortar",
-    "servilleta",
-    "plato hondo",
-    "tenedor pequeño",
-    "abrelatas",
-    "cafetera",
-    "tostadora",
-    "batidora",
-    "horno",
-    "congelador",
-    "lavavajillas",
-    "cubo de basura",
-    "escoba",
-    "fregona",
-    "cubeta",
-    "detergente",
-    "percha"
-  ],
-  "travel": [
-    "avión",
-    "aeropuerto",
-    "maleta",
-    "pasaporte",
-    "billete de tren",
-    "estación",
-    "mapa",
-    "hotel",
-    "playa",
-    "montaña",
-    "mochila de viaje",
-    "guía turística",
-    "taxi",
-    "autobús",
-    "metro",
-    "bicicleta",
-    "barco",
-    "carretera",
-    "frontera",
-    "vacaciones",
-    "camping",
-    "tienda de campaña",
-    "fotografía",
-    "souvenir",
-    "excursión",
-    "tren",
-    "coche de alquiler",
-    "recepción",
-    "habitación de hotel",
-    "reserva",
-    "billete",
-    "equipaje",
-    "aduana",
-    "control de seguridad",
-    "puerta de embarque",
-    "vuelo",
-    "retraso",
-    "escala",
-    "ventanilla",
-    "asiento",
-    "conductor",
-    "estación de autobuses",
-    "parada",
-    "caravana",
-    "furgoneta",
-    "autopista",
-    "puente",
-    "túnel",
-    "semáforo",
-    "gasolinera",
-    "playa de arena",
-    "isla",
-    "lago",
-    "río",
-    "cascada",
-    "bosque",
-    "desierto",
-    "volcán",
-    "castillo",
-    "museo",
-    "monumento",
-    "iglesia",
-    "plaza",
-    "mercado",
-    "restaurante",
-    "cafetería",
-    "calle",
-    "ciudad",
-    "pueblo",
-    "país",
-    "frontera",
-    "idioma",
-    "dinero",
-    "tarjeta bancaria",
-    "cámara de fotos",
-    "protector solar",
-    "gafas de sol",
-    "sombrero",
-    "chanclas",
-    "toalla de playa",
-    "brújula",
-    "tienda",
-    "saco de dormir",
-    "sendero",
-    "excursión en barco",
-    "visita guiada",
-    "fotografía",
-    "postal",
-    "recuerdo",
-    "aventura",
-    "viaje de ida",
-    "viaje de vuelta",
-    "billete de ida y vuelta",
-    "hotel de lujo",
-    "albergue",
-    "habitación doble",
-    "pasar la noche",
-    "perderse",
-    "hacer turismo"
-  ],
-  "entertainment": [
-    "película",
-    "serie de televisión",
-    "canción",
-    "concierto",
-    "teatro",
-    "actor",
-    "actriz",
-    "cantante",
-    "bailar",
-    "guitarra",
-    "piano",
-    "micrófono",
-    "televisión",
-    "mando a distancia",
-    "videojuego",
-    "juego de mesa",
-    "rompecabezas",
-    "libro",
-    "cómic",
-    "biblioteca",
-    "cine",
-    "palomitas",
-    "payaso",
-    "magia",
-    "fiesta",
-    "banda de música",
-    "batería",
-    "violín",
-    "flauta",
-    "tambor",
-    "radio",
-    "podcast",
-    "película de acción",
-    "película de miedo",
-    "comedia",
-    "dibujos animados",
-    "documental",
-    "serie de misterio",
-    "personaje",
-    "superhéroe",
-    "villano",
-    "princesa",
-    "pirata",
-    "detective",
-    "robot",
-    "monstruo",
-    "dragón",
-    "fantasma",
-    "mago",
-    "disfraz",
-    "máscara",
-    "escenario",
-    "público",
-    "entrada",
-    "taquilla",
-    "butaca",
-    "aplausos",
-    "escena",
-    "director",
-    "cámara",
-    "guion",
-    "final feliz",
-    "historia",
-    "aventura",
-    "cuento",
-    "novela",
-    "poema",
-    "revista",
-    "periódico",
-    "fotografía",
-    "pintura",
-    "museo",
-    "galería de arte",
-    "festival",
-    "feria",
-    "circo",
-    "karaoke",
-    "baile",
-    "concurso",
-    "premio",
-    "trofeo",
-    "broma",
-    "chiste",
-    "adivinanza",
-    "juguete",
-    "muñeca",
-    "peluche",
-    "cartas",
-    "dados",
-    "dominó",
-    "ajedrez",
-    "monopoly",
-    "puzle",
-    "consola",
-    "mando",
-    "pantalla",
-    "internet",
-    "redes sociales",
-    "video musical"
-  ],
-  "sports and outdoors": [
-    "fútbol",
-    "baloncesto",
-    "voleibol",
-    "tenis",
-    "natación",
-    "ciclismo",
-    "correr",
-    "senderismo",
-    "esquí",
-    "surf",
-    "patinaje",
-    "escalada",
-    "campamento",
-    "tienda de campaña",
-    "saco de dormir",
-    "pelota",
-    "raqueta",
-    "casco",
-    "guantes",
-    "zapatillas deportivas",
-    "piscina",
-    "campo de fútbol",
-    "montaña",
-    "bosque",
-    "picnic",
-    "balón",
-    "portería",
-    "canasta",
-    "red",
-    "campo de tenis",
-    "pista",
-    "árbitro",
-    "entrenador",
-    "equipo",
-    "jugador",
-    "capitán",
-    "gol",
-    "punto",
-    "partido",
-    "competición",
-    "campeonato",
-    "medalla",
-    "trofeo",
-    "ganador",
-    "perdedor",
-    "correr una carrera",
-    "maratón",
-    "bicicleta de montaña",
-    "casco de bicicleta",
-    "patinete",
-    "monopatín",
-    "remo",
-    "canoa",
-    "kayak",
-    "barco",
-    "pesca",
-    "caña de pescar",
-    "buceo",
-    "gafas de buceo",
-    "esnórquel",
-    "playa",
-    "ola",
-    "arena",
-    "sol",
-    "parque",
-    "naturaleza",
-    "árbol",
-    "río",
-    "lago",
-    "cascada",
-    "sendero",
-    "tienda de campaña",
-    "fogata",
-    "barbacoa",
-    "mochila",
-    "brújula",
-    "mapa",
-    "linterna",
-    "botella de agua",
-    "protector solar",
-    "gafas de sol",
-    "sombrero",
-    "toalla",
-    "cuerda",
-    "piedra",
-    "cueva",
-    "volcán",
-    "desierto",
-    "caballo",
-    "paseo a caballo",
-    "perro",
-    "jardín",
-    "huerto",
-    "cometa",
-    "frisbee",
-    "jugar al escondite",
-    "correr",
-    "saltar",
-    "nadar",
-    "trepar"
-  ]
+  "A1": {
+    "daily objects": [
+      {
+        "phrase": "cepillo de dientes",
+        "translation": "toothbrush"
+      },
+      {
+        "phrase": "teléfono móvil",
+        "translation": "mobile phone"
+      },
+      {
+        "phrase": "llaves",
+        "translation": "keys"
+      },
+      {
+        "phrase": "mochila",
+        "translation": "backpack"
+      },
+      {
+        "phrase": "reloj",
+        "translation": "clock"
+      },
+      {
+        "phrase": "gafas de sol",
+        "translation": "sunglasses"
+      },
+      {
+        "phrase": "botella de agua",
+        "translation": "water bottle"
+      },
+      {
+        "phrase": "paraguas",
+        "translation": "umbrella"
+      },
+      {
+        "phrase": "almohada",
+        "translation": "pillow"
+      },
+      {
+        "phrase": "manta",
+        "translation": "blanket"
+      },
+      {
+        "phrase": "espejo",
+        "translation": "mirror"
+      },
+      {
+        "phrase": "cuchara",
+        "translation": "spoon"
+      },
+      {
+        "phrase": "tenedor",
+        "translation": "fork"
+      },
+      {
+        "phrase": "taza",
+        "translation": "cup"
+      },
+      {
+        "phrase": "plato",
+        "translation": "plate"
+      },
+      {
+        "phrase": "nevera",
+        "translation": "refrigerator"
+      },
+      {
+        "phrase": "microondas",
+        "translation": "microwave"
+      },
+      {
+        "phrase": "aspiradora",
+        "translation": "vacuum cleaner"
+      },
+      {
+        "phrase": "lavadora",
+        "translation": "washing machine"
+      },
+      {
+        "phrase": "toalla",
+        "translation": "towel"
+      },
+      {
+        "phrase": "zapatos",
+        "translation": "shoes"
+      },
+      {
+        "phrase": "camiseta",
+        "translation": "t-shirt"
+      },
+      {
+        "phrase": "sombrero",
+        "translation": "hat"
+      },
+      {
+        "phrase": "lápiz",
+        "translation": "pencil"
+      },
+      {
+        "phrase": "ordenador",
+        "translation": "computer"
+      },
+      {
+        "phrase": "bolígrafo",
+        "translation": "pen"
+      },
+      {
+        "phrase": "cuaderno",
+        "translation": "notebook"
+      },
+      {
+        "phrase": "libro",
+        "translation": "book"
+      },
+      {
+        "phrase": "gafas",
+        "translation": "glasses"
+      },
+      {
+        "phrase": "cartera",
+        "translation": "wallet"
+      },
+      {
+        "phrase": "monedero",
+        "translation": "purse"
+      },
+      {
+        "phrase": "reloj de pulsera",
+        "translation": "wrist watch"
+      },
+      {
+        "phrase": "cinturón",
+        "translation": "belt"
+      }
+    ],
+    "travel": [
+      {
+        "phrase": "avión",
+        "translation": "plane"
+      },
+      {
+        "phrase": "aeropuerto",
+        "translation": "airport"
+      },
+      {
+        "phrase": "maleta",
+        "translation": "suitcase"
+      },
+      {
+        "phrase": "pasaporte",
+        "translation": "passport"
+      },
+      {
+        "phrase": "billete de tren",
+        "translation": "train ticket"
+      },
+      {
+        "phrase": "estación",
+        "translation": "station"
+      },
+      {
+        "phrase": "mapa",
+        "translation": "map"
+      },
+      {
+        "phrase": "hotel",
+        "translation": "hotel"
+      },
+      {
+        "phrase": "playa",
+        "translation": "beach"
+      },
+      {
+        "phrase": "montaña",
+        "translation": "mountain"
+      },
+      {
+        "phrase": "mochila de viaje",
+        "translation": "travel backpack"
+      },
+      {
+        "phrase": "guía turística",
+        "translation": "tourist guide"
+      },
+      {
+        "phrase": "taxi",
+        "translation": "taxi"
+      },
+      {
+        "phrase": "autobús",
+        "translation": "bus"
+      },
+      {
+        "phrase": "metro",
+        "translation": "meter"
+      },
+      {
+        "phrase": "bicicleta",
+        "translation": "bicycle"
+      },
+      {
+        "phrase": "barco",
+        "translation": "boat"
+      },
+      {
+        "phrase": "carretera",
+        "translation": "road"
+      },
+      {
+        "phrase": "frontera",
+        "translation": "border"
+      },
+      {
+        "phrase": "vacaciones",
+        "translation": "vacation"
+      },
+      {
+        "phrase": "camping",
+        "translation": "camping"
+      },
+      {
+        "phrase": "tienda de campaña",
+        "translation": "tent"
+      },
+      {
+        "phrase": "fotografía",
+        "translation": "photography"
+      },
+      {
+        "phrase": "souvenir",
+        "translation": "souvenir"
+      },
+      {
+        "phrase": "excursión",
+        "translation": "excursion"
+      },
+      {
+        "phrase": "tren",
+        "translation": "train"
+      },
+      {
+        "phrase": "coche de alquiler",
+        "translation": "rental car"
+      },
+      {
+        "phrase": "recepción",
+        "translation": "reception"
+      },
+      {
+        "phrase": "habitación de hotel",
+        "translation": "hotel room"
+      },
+      {
+        "phrase": "reserva",
+        "translation": "reservation"
+      },
+      {
+        "phrase": "billete",
+        "translation": "ticket"
+      },
+      {
+        "phrase": "equipaje",
+        "translation": "luggage"
+      },
+      {
+        "phrase": "aduana",
+        "translation": "customs"
+      }
+    ],
+    "entertainment": [
+      {
+        "phrase": "película",
+        "translation": "movie"
+      },
+      {
+        "phrase": "serie de televisión",
+        "translation": "television series"
+      },
+      {
+        "phrase": "canción",
+        "translation": "song"
+      },
+      {
+        "phrase": "concierto",
+        "translation": "concert"
+      },
+      {
+        "phrase": "teatro",
+        "translation": "theater"
+      },
+      {
+        "phrase": "actor",
+        "translation": "actor"
+      },
+      {
+        "phrase": "actriz",
+        "translation": "actress"
+      },
+      {
+        "phrase": "cantante",
+        "translation": "singer"
+      },
+      {
+        "phrase": "bailar",
+        "translation": "dance"
+      },
+      {
+        "phrase": "guitarra",
+        "translation": "guitar"
+      },
+      {
+        "phrase": "piano",
+        "translation": "piano"
+      },
+      {
+        "phrase": "micrófono",
+        "translation": "microphone"
+      },
+      {
+        "phrase": "televisión",
+        "translation": "television"
+      },
+      {
+        "phrase": "mando a distancia",
+        "translation": "remote control"
+      },
+      {
+        "phrase": "videojuego",
+        "translation": "video game"
+      },
+      {
+        "phrase": "juego de mesa",
+        "translation": "board game"
+      },
+      {
+        "phrase": "rompecabezas",
+        "translation": "puzzle"
+      },
+      {
+        "phrase": "libro",
+        "translation": "book"
+      },
+      {
+        "phrase": "cómic",
+        "translation": "comic"
+      },
+      {
+        "phrase": "biblioteca",
+        "translation": "library"
+      },
+      {
+        "phrase": "cine",
+        "translation": "cinema"
+      },
+      {
+        "phrase": "palomitas",
+        "translation": "popcorn"
+      },
+      {
+        "phrase": "payaso",
+        "translation": "clown"
+      },
+      {
+        "phrase": "magia",
+        "translation": "magic"
+      },
+      {
+        "phrase": "fiesta",
+        "translation": "party"
+      },
+      {
+        "phrase": "banda de música",
+        "translation": "music band"
+      },
+      {
+        "phrase": "batería",
+        "translation": "battery"
+      },
+      {
+        "phrase": "violín",
+        "translation": "violin"
+      },
+      {
+        "phrase": "flauta",
+        "translation": "flute"
+      },
+      {
+        "phrase": "tambor",
+        "translation": "drum"
+      },
+      {
+        "phrase": "radio",
+        "translation": "radio"
+      },
+      {
+        "phrase": "podcast",
+        "translation": "podcast"
+      },
+      {
+        "phrase": "película de acción",
+        "translation": "action movie"
+      }
+    ],
+    "sports and outdoors": [
+      {
+        "phrase": "fútbol",
+        "translation": "soccer"
+      },
+      {
+        "phrase": "baloncesto",
+        "translation": "basketball"
+      },
+      {
+        "phrase": "voleibol",
+        "translation": "volleyball"
+      },
+      {
+        "phrase": "tenis",
+        "translation": "tennis"
+      },
+      {
+        "phrase": "natación",
+        "translation": "swimming"
+      },
+      {
+        "phrase": "ciclismo",
+        "translation": "cycling"
+      },
+      {
+        "phrase": "correr",
+        "translation": "run"
+      },
+      {
+        "phrase": "senderismo",
+        "translation": "hiking"
+      },
+      {
+        "phrase": "esquí",
+        "translation": "ski"
+      },
+      {
+        "phrase": "surf",
+        "translation": "surf"
+      },
+      {
+        "phrase": "patinaje",
+        "translation": "skating"
+      },
+      {
+        "phrase": "escalada",
+        "translation": "climbing"
+      },
+      {
+        "phrase": "campamento",
+        "translation": "camp"
+      },
+      {
+        "phrase": "tienda de campaña",
+        "translation": "tent"
+      },
+      {
+        "phrase": "saco de dormir",
+        "translation": "sleeping bag"
+      },
+      {
+        "phrase": "pelota",
+        "translation": "ball"
+      },
+      {
+        "phrase": "raqueta",
+        "translation": "racket"
+      },
+      {
+        "phrase": "casco",
+        "translation": "helmet"
+      },
+      {
+        "phrase": "guantes",
+        "translation": "gloves"
+      },
+      {
+        "phrase": "zapatillas deportivas",
+        "translation": "sports shoes"
+      },
+      {
+        "phrase": "piscina",
+        "translation": "swimming pool"
+      },
+      {
+        "phrase": "campo de fútbol",
+        "translation": "soccer field"
+      },
+      {
+        "phrase": "montaña",
+        "translation": "mountain"
+      },
+      {
+        "phrase": "bosque",
+        "translation": "forest"
+      },
+      {
+        "phrase": "picnic",
+        "translation": "picnic"
+      },
+      {
+        "phrase": "balón",
+        "translation": "ball"
+      },
+      {
+        "phrase": "portería",
+        "translation": "goal"
+      },
+      {
+        "phrase": "canasta",
+        "translation": "basket"
+      },
+      {
+        "phrase": "red",
+        "translation": "network"
+      },
+      {
+        "phrase": "campo de tenis",
+        "translation": "tennis court"
+      },
+      {
+        "phrase": "pista",
+        "translation": "track"
+      },
+      {
+        "phrase": "árbitro",
+        "translation": "referee"
+      },
+      {
+        "phrase": "entrenador",
+        "translation": "coach"
+      }
+    ]
+  },
+  "B1": {
+    "daily objects": [
+      {
+        "phrase": "chaqueta",
+        "translation": "jacket"
+      },
+      {
+        "phrase": "pantalones",
+        "translation": "pants"
+      },
+      {
+        "phrase": "calcetines",
+        "translation": "socks"
+      },
+      {
+        "phrase": "abrigo",
+        "translation": "coat"
+      },
+      {
+        "phrase": "bufanda",
+        "translation": "scarf"
+      },
+      {
+        "phrase": "guantes",
+        "translation": "gloves"
+      },
+      {
+        "phrase": "cepillo",
+        "translation": "brush"
+      },
+      {
+        "phrase": "peine",
+        "translation": "comb"
+      },
+      {
+        "phrase": "jabón",
+        "translation": "soap"
+      },
+      {
+        "phrase": "champú",
+        "translation": "shampoo"
+      },
+      {
+        "phrase": "esponja",
+        "translation": "sponge"
+      },
+      {
+        "phrase": "secador de pelo",
+        "translation": "hair dryer"
+      },
+      {
+        "phrase": "papel higiénico",
+        "translation": "toilet paper"
+      },
+      {
+        "phrase": "pañuelo",
+        "translation": "handkerchief"
+      },
+      {
+        "phrase": "crema",
+        "translation": "cream"
+      },
+      {
+        "phrase": "perfume",
+        "translation": "perfume"
+      },
+      {
+        "phrase": "cama",
+        "translation": "bed"
+      },
+      {
+        "phrase": "sofá",
+        "translation": "sofa"
+      },
+      {
+        "phrase": "silla",
+        "translation": "chair"
+      },
+      {
+        "phrase": "mesa",
+        "translation": "table"
+      },
+      {
+        "phrase": "escritorio",
+        "translation": "desk"
+      },
+      {
+        "phrase": "lámpara",
+        "translation": "lamp"
+      },
+      {
+        "phrase": "televisión",
+        "translation": "television"
+      },
+      {
+        "phrase": "mando a distancia",
+        "translation": "remote control"
+      },
+      {
+        "phrase": "altavoz",
+        "translation": "speaker"
+      },
+      {
+        "phrase": "auriculares",
+        "translation": "headphones"
+      },
+      {
+        "phrase": "cargador",
+        "translation": "charger"
+      },
+      {
+        "phrase": "enchufe",
+        "translation": "plug"
+      },
+      {
+        "phrase": "cable",
+        "translation": "cable"
+      },
+      {
+        "phrase": "cámara",
+        "translation": "camera"
+      },
+      {
+        "phrase": "batería",
+        "translation": "battery"
+      },
+      {
+        "phrase": "linterna",
+        "translation": "flashlight"
+      },
+      {
+        "phrase": "reloj despertador",
+        "translation": "alarm clock"
+      }
+    ],
+    "travel": [
+      {
+        "phrase": "control de seguridad",
+        "translation": "security check"
+      },
+      {
+        "phrase": "puerta de embarque",
+        "translation": "boarding gate"
+      },
+      {
+        "phrase": "vuelo",
+        "translation": "flight"
+      },
+      {
+        "phrase": "retraso",
+        "translation": "delay"
+      },
+      {
+        "phrase": "escala",
+        "translation": "scale"
+      },
+      {
+        "phrase": "ventanilla",
+        "translation": "window"
+      },
+      {
+        "phrase": "asiento",
+        "translation": "seat"
+      },
+      {
+        "phrase": "conductor",
+        "translation": "driver"
+      },
+      {
+        "phrase": "estación de autobuses",
+        "translation": "bus station"
+      },
+      {
+        "phrase": "parada",
+        "translation": "stop"
+      },
+      {
+        "phrase": "caravana",
+        "translation": "caravan"
+      },
+      {
+        "phrase": "furgoneta",
+        "translation": "van"
+      },
+      {
+        "phrase": "autopista",
+        "translation": "highway"
+      },
+      {
+        "phrase": "puente",
+        "translation": "bridge"
+      },
+      {
+        "phrase": "túnel",
+        "translation": "tunnel"
+      },
+      {
+        "phrase": "semáforo",
+        "translation": "traffic light"
+      },
+      {
+        "phrase": "gasolinera",
+        "translation": "gas station"
+      },
+      {
+        "phrase": "playa de arena",
+        "translation": "sandy beach"
+      },
+      {
+        "phrase": "isla",
+        "translation": "island"
+      },
+      {
+        "phrase": "lago",
+        "translation": "lake"
+      },
+      {
+        "phrase": "río",
+        "translation": "river"
+      },
+      {
+        "phrase": "cascada",
+        "translation": "waterfall"
+      },
+      {
+        "phrase": "bosque",
+        "translation": "forest"
+      },
+      {
+        "phrase": "desierto",
+        "translation": "desert"
+      },
+      {
+        "phrase": "volcán",
+        "translation": "volcano"
+      },
+      {
+        "phrase": "castillo",
+        "translation": "castle"
+      },
+      {
+        "phrase": "museo",
+        "translation": "museum"
+      },
+      {
+        "phrase": "monumento",
+        "translation": "monument"
+      },
+      {
+        "phrase": "iglesia",
+        "translation": "church"
+      },
+      {
+        "phrase": "plaza",
+        "translation": "square"
+      },
+      {
+        "phrase": "mercado",
+        "translation": "market"
+      },
+      {
+        "phrase": "restaurante",
+        "translation": "restaurant"
+      },
+      {
+        "phrase": "cafetería",
+        "translation": "cafeteria"
+      }
+    ],
+    "entertainment": [
+      {
+        "phrase": "película de miedo",
+        "translation": "scary movie"
+      },
+      {
+        "phrase": "comedia",
+        "translation": "comedy"
+      },
+      {
+        "phrase": "dibujos animados",
+        "translation": "cartoon"
+      },
+      {
+        "phrase": "documental",
+        "translation": "documentary"
+      },
+      {
+        "phrase": "serie de misterio",
+        "translation": "mystery series"
+      },
+      {
+        "phrase": "personaje",
+        "translation": "character"
+      },
+      {
+        "phrase": "superhéroe",
+        "translation": "superhero"
+      },
+      {
+        "phrase": "villano",
+        "translation": "villain"
+      },
+      {
+        "phrase": "princesa",
+        "translation": "princess"
+      },
+      {
+        "phrase": "pirata",
+        "translation": "pirate"
+      },
+      {
+        "phrase": "detective",
+        "translation": "detective"
+      },
+      {
+        "phrase": "robot",
+        "translation": "robot"
+      },
+      {
+        "phrase": "monstruo",
+        "translation": "monster"
+      },
+      {
+        "phrase": "dragón",
+        "translation": "dragon"
+      },
+      {
+        "phrase": "fantasma",
+        "translation": "ghost"
+      },
+      {
+        "phrase": "mago",
+        "translation": "magician"
+      },
+      {
+        "phrase": "disfraz",
+        "translation": "costume"
+      },
+      {
+        "phrase": "máscara",
+        "translation": "mask"
+      },
+      {
+        "phrase": "escenario",
+        "translation": "stage"
+      },
+      {
+        "phrase": "público",
+        "translation": "public"
+      },
+      {
+        "phrase": "entrada",
+        "translation": "entry"
+      },
+      {
+        "phrase": "taquilla",
+        "translation": "box office"
+      },
+      {
+        "phrase": "butaca",
+        "translation": "armchair"
+      },
+      {
+        "phrase": "aplausos",
+        "translation": "applause"
+      },
+      {
+        "phrase": "escena",
+        "translation": "scene"
+      },
+      {
+        "phrase": "director",
+        "translation": "director"
+      },
+      {
+        "phrase": "cámara",
+        "translation": "camera"
+      },
+      {
+        "phrase": "guion",
+        "translation": "script"
+      },
+      {
+        "phrase": "final feliz",
+        "translation": "happy ending"
+      },
+      {
+        "phrase": "historia",
+        "translation": "history"
+      },
+      {
+        "phrase": "aventura",
+        "translation": "adventure"
+      },
+      {
+        "phrase": "cuento",
+        "translation": "story"
+      },
+      {
+        "phrase": "novela",
+        "translation": "novel"
+      }
+    ],
+    "sports and outdoors": [
+      {
+        "phrase": "equipo",
+        "translation": "team"
+      },
+      {
+        "phrase": "jugador",
+        "translation": "player"
+      },
+      {
+        "phrase": "capitán",
+        "translation": "captain"
+      },
+      {
+        "phrase": "gol",
+        "translation": "goal"
+      },
+      {
+        "phrase": "punto",
+        "translation": "point"
+      },
+      {
+        "phrase": "partido",
+        "translation": "party"
+      },
+      {
+        "phrase": "competición",
+        "translation": "competition"
+      },
+      {
+        "phrase": "campeonato",
+        "translation": "championship"
+      },
+      {
+        "phrase": "medalla",
+        "translation": "medal"
+      },
+      {
+        "phrase": "trofeo",
+        "translation": "trophy"
+      },
+      {
+        "phrase": "ganador",
+        "translation": "winner"
+      },
+      {
+        "phrase": "perdedor",
+        "translation": "loser"
+      },
+      {
+        "phrase": "correr una carrera",
+        "translation": "run a race"
+      },
+      {
+        "phrase": "maratón",
+        "translation": "marathon"
+      },
+      {
+        "phrase": "bicicleta de montaña",
+        "translation": "mountain bike"
+      },
+      {
+        "phrase": "casco de bicicleta",
+        "translation": "bicycle helmet"
+      },
+      {
+        "phrase": "patinete",
+        "translation": "scooter"
+      },
+      {
+        "phrase": "monopatín",
+        "translation": "skateboard"
+      },
+      {
+        "phrase": "remo",
+        "translation": "rowing"
+      },
+      {
+        "phrase": "canoa",
+        "translation": "canoe"
+      },
+      {
+        "phrase": "kayak",
+        "translation": "kayak"
+      },
+      {
+        "phrase": "barco",
+        "translation": "boat"
+      },
+      {
+        "phrase": "pesca",
+        "translation": "fishing"
+      },
+      {
+        "phrase": "caña de pescar",
+        "translation": "fishing rod"
+      },
+      {
+        "phrase": "buceo",
+        "translation": "diving"
+      },
+      {
+        "phrase": "gafas de buceo",
+        "translation": "diving goggles"
+      },
+      {
+        "phrase": "esnórquel",
+        "translation": "snorkeling"
+      },
+      {
+        "phrase": "playa",
+        "translation": "beach"
+      },
+      {
+        "phrase": "ola",
+        "translation": "wave"
+      },
+      {
+        "phrase": "arena",
+        "translation": "sand"
+      },
+      {
+        "phrase": "sol",
+        "translation": "sun"
+      },
+      {
+        "phrase": "parque",
+        "translation": "park"
+      },
+      {
+        "phrase": "naturaleza",
+        "translation": "nature"
+      },
+      {
+        "phrase": "árbol",
+        "translation": "tree"
+      }
+    ]
+  },
+  "C1": {
+    "daily objects": [
+      {
+        "phrase": "vela",
+        "translation": "candle"
+      },
+      {
+        "phrase": "cerilla",
+        "translation": "match"
+      },
+      {
+        "phrase": "tijeras",
+        "translation": "scissors"
+      },
+      {
+        "phrase": "pegamento",
+        "translation": "glue"
+      },
+      {
+        "phrase": "regla",
+        "translation": "rule"
+      },
+      {
+        "phrase": "mochila escolar",
+        "translation": "school backpack"
+      },
+      {
+        "phrase": "estuche",
+        "translation": "case"
+      },
+      {
+        "phrase": "papel",
+        "translation": "paper"
+      },
+      {
+        "phrase": "sobre",
+        "translation": "about"
+      },
+      {
+        "phrase": "caja",
+        "translation": "box"
+      },
+      {
+        "phrase": "bolsa",
+        "translation": "bag"
+      },
+      {
+        "phrase": "botella",
+        "translation": "bottle"
+      },
+      {
+        "phrase": "vaso",
+        "translation": "glass"
+      },
+      {
+        "phrase": "sartén",
+        "translation": "frying pan"
+      },
+      {
+        "phrase": "olla",
+        "translation": "pot"
+      },
+      {
+        "phrase": "cuchillo",
+        "translation": "knife"
+      },
+      {
+        "phrase": "tabla de cortar",
+        "translation": "cutting board"
+      },
+      {
+        "phrase": "servilleta",
+        "translation": "napkin"
+      },
+      {
+        "phrase": "plato hondo",
+        "translation": "deep plate"
+      },
+      {
+        "phrase": "tenedor pequeño",
+        "translation": "small fork"
+      },
+      {
+        "phrase": "abrelatas",
+        "translation": "can opener"
+      },
+      {
+        "phrase": "cafetera",
+        "translation": "coffee maker"
+      },
+      {
+        "phrase": "tostadora",
+        "translation": "toaster"
+      },
+      {
+        "phrase": "batidora",
+        "translation": "blender"
+      },
+      {
+        "phrase": "horno",
+        "translation": "oven"
+      },
+      {
+        "phrase": "congelador",
+        "translation": "freezer"
+      },
+      {
+        "phrase": "lavavajillas",
+        "translation": "dishwasher"
+      },
+      {
+        "phrase": "cubo de basura",
+        "translation": "trash can"
+      },
+      {
+        "phrase": "escoba",
+        "translation": "broom"
+      },
+      {
+        "phrase": "fregona",
+        "translation": "mop"
+      },
+      {
+        "phrase": "cubeta",
+        "translation": "bucket"
+      },
+      {
+        "phrase": "detergente",
+        "translation": "detergent"
+      },
+      {
+        "phrase": "percha",
+        "translation": "hanger"
+      }
+    ],
+    "travel": [
+      {
+        "phrase": "calle",
+        "translation": "street"
+      },
+      {
+        "phrase": "ciudad",
+        "translation": "city"
+      },
+      {
+        "phrase": "pueblo",
+        "translation": "town"
+      },
+      {
+        "phrase": "país",
+        "translation": "country"
+      },
+      {
+        "phrase": "frontera",
+        "translation": "border"
+      },
+      {
+        "phrase": "idioma",
+        "translation": "language"
+      },
+      {
+        "phrase": "dinero",
+        "translation": "money"
+      },
+      {
+        "phrase": "tarjeta bancaria",
+        "translation": "bank card"
+      },
+      {
+        "phrase": "cámara de fotos",
+        "translation": "photo camera"
+      },
+      {
+        "phrase": "protector solar",
+        "translation": "sunscreen"
+      },
+      {
+        "phrase": "gafas de sol",
+        "translation": "sunglasses"
+      },
+      {
+        "phrase": "sombrero",
+        "translation": "hat"
+      },
+      {
+        "phrase": "chanclas",
+        "translation": "flip flops"
+      },
+      {
+        "phrase": "toalla de playa",
+        "translation": "beach towel"
+      },
+      {
+        "phrase": "brújula",
+        "translation": "compass"
+      },
+      {
+        "phrase": "tienda",
+        "translation": "store"
+      },
+      {
+        "phrase": "saco de dormir",
+        "translation": "sleeping bag"
+      },
+      {
+        "phrase": "sendero",
+        "translation": "path"
+      },
+      {
+        "phrase": "excursión en barco",
+        "translation": "boat excursion"
+      },
+      {
+        "phrase": "visita guiada",
+        "translation": "guided tour"
+      },
+      {
+        "phrase": "fotografía",
+        "translation": "photography"
+      },
+      {
+        "phrase": "postal",
+        "translation": "postcard"
+      },
+      {
+        "phrase": "recuerdo",
+        "translation": "I remember"
+      },
+      {
+        "phrase": "aventura",
+        "translation": "adventure"
+      },
+      {
+        "phrase": "viaje de ida",
+        "translation": "one way trip"
+      },
+      {
+        "phrase": "viaje de vuelta",
+        "translation": "return trip"
+      },
+      {
+        "phrase": "billete de ida y vuelta",
+        "translation": "round trip ticket"
+      },
+      {
+        "phrase": "hotel de lujo",
+        "translation": "luxury hotel"
+      },
+      {
+        "phrase": "albergue",
+        "translation": "hostel"
+      },
+      {
+        "phrase": "habitación doble",
+        "translation": "double room"
+      },
+      {
+        "phrase": "pasar la noche",
+        "translation": "spend the night"
+      },
+      {
+        "phrase": "perderse",
+        "translation": "get lost"
+      },
+      {
+        "phrase": "hacer turismo",
+        "translation": "go sightseeing"
+      }
+    ],
+    "entertainment": [
+      {
+        "phrase": "poema",
+        "translation": "poem"
+      },
+      {
+        "phrase": "revista",
+        "translation": "magazine"
+      },
+      {
+        "phrase": "periódico",
+        "translation": "newspaper"
+      },
+      {
+        "phrase": "fotografía",
+        "translation": "photography"
+      },
+      {
+        "phrase": "pintura",
+        "translation": "painting"
+      },
+      {
+        "phrase": "museo",
+        "translation": "museum"
+      },
+      {
+        "phrase": "galería de arte",
+        "translation": "art gallery"
+      },
+      {
+        "phrase": "festival",
+        "translation": "festival"
+      },
+      {
+        "phrase": "feria",
+        "translation": "fair"
+      },
+      {
+        "phrase": "circo",
+        "translation": "circus"
+      },
+      {
+        "phrase": "karaoke",
+        "translation": "karaoke"
+      },
+      {
+        "phrase": "baile",
+        "translation": "dance"
+      },
+      {
+        "phrase": "concurso",
+        "translation": "contest"
+      },
+      {
+        "phrase": "premio",
+        "translation": "prize"
+      },
+      {
+        "phrase": "trofeo",
+        "translation": "trophy"
+      },
+      {
+        "phrase": "broma",
+        "translation": "joke"
+      },
+      {
+        "phrase": "chiste",
+        "translation": "joke"
+      },
+      {
+        "phrase": "adivinanza",
+        "translation": "riddle"
+      },
+      {
+        "phrase": "juguete",
+        "translation": "toy"
+      },
+      {
+        "phrase": "muñeca",
+        "translation": "doll"
+      },
+      {
+        "phrase": "peluche",
+        "translation": "stuffed animal"
+      },
+      {
+        "phrase": "cartas",
+        "translation": "letters"
+      },
+      {
+        "phrase": "dados",
+        "translation": "dice"
+      },
+      {
+        "phrase": "dominó",
+        "translation": "dominoes"
+      },
+      {
+        "phrase": "ajedrez",
+        "translation": "chess"
+      },
+      {
+        "phrase": "monopoly",
+        "translation": "monopoly"
+      },
+      {
+        "phrase": "puzle",
+        "translation": "puzzle"
+      },
+      {
+        "phrase": "consola",
+        "translation": "console"
+      },
+      {
+        "phrase": "mando",
+        "translation": "command"
+      },
+      {
+        "phrase": "pantalla",
+        "translation": "screen"
+      },
+      {
+        "phrase": "internet",
+        "translation": "internet"
+      },
+      {
+        "phrase": "redes sociales",
+        "translation": "social networks"
+      },
+      {
+        "phrase": "video musical",
+        "translation": "music video"
+      }
+    ],
+    "sports and outdoors": [
+      {
+        "phrase": "río",
+        "translation": "river"
+      },
+      {
+        "phrase": "lago",
+        "translation": "lake"
+      },
+      {
+        "phrase": "cascada",
+        "translation": "waterfall"
+      },
+      {
+        "phrase": "sendero",
+        "translation": "path"
+      },
+      {
+        "phrase": "tienda de campaña",
+        "translation": "tent"
+      },
+      {
+        "phrase": "fogata",
+        "translation": "campfire"
+      },
+      {
+        "phrase": "barbacoa",
+        "translation": "barbecue"
+      },
+      {
+        "phrase": "mochila",
+        "translation": "backpack"
+      },
+      {
+        "phrase": "brújula",
+        "translation": "compass"
+      },
+      {
+        "phrase": "mapa",
+        "translation": "map"
+      },
+      {
+        "phrase": "linterna",
+        "translation": "flashlight"
+      },
+      {
+        "phrase": "botella de agua",
+        "translation": "water bottle"
+      },
+      {
+        "phrase": "protector solar",
+        "translation": "sunscreen"
+      },
+      {
+        "phrase": "gafas de sol",
+        "translation": "sunglasses"
+      },
+      {
+        "phrase": "sombrero",
+        "translation": "hat"
+      },
+      {
+        "phrase": "toalla",
+        "translation": "towel"
+      },
+      {
+        "phrase": "cuerda",
+        "translation": "rope"
+      },
+      {
+        "phrase": "piedra",
+        "translation": "stone"
+      },
+      {
+        "phrase": "cueva",
+        "translation": "cave"
+      },
+      {
+        "phrase": "volcán",
+        "translation": "volcano"
+      },
+      {
+        "phrase": "desierto",
+        "translation": "desert"
+      },
+      {
+        "phrase": "caballo",
+        "translation": "horse"
+      },
+      {
+        "phrase": "paseo a caballo",
+        "translation": "horse ride"
+      },
+      {
+        "phrase": "perro",
+        "translation": "dog"
+      },
+      {
+        "phrase": "jardín",
+        "translation": "garden"
+      },
+      {
+        "phrase": "huerto",
+        "translation": "orchard"
+      },
+      {
+        "phrase": "cometa",
+        "translation": "comet"
+      },
+      {
+        "phrase": "frisbee",
+        "translation": "frisbee"
+      },
+      {
+        "phrase": "jugar al escondite",
+        "translation": "play hide and seek"
+      },
+      {
+        "phrase": "correr",
+        "translation": "run"
+      },
+      {
+        "phrase": "saltar",
+        "translation": "jump"
+      },
+      {
+        "phrase": "nadar",
+        "translation": "swim"
+      },
+      {
+        "phrase": "trepar",
+        "translation": "climb"
+      }
+    ]
+  }
 }
